@@ -8,7 +8,7 @@ Welcome to the **MailLogSentinel** documentation! Below is the table of contents
 
 ## Usage & Configuration
 - [Features](Features.md)
-- [Configuration](Configuration.md)
+- [Configuration](Configuration)
 - [Data Management](Data-Management.md)
 - [Reporting](Reporting.md)
 
