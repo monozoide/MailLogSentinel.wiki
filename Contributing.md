@@ -66,6 +66,6 @@ If you have deep knowledge of the project’s internals:
      - Ensure compatibility tests pass on all supported platforms.
    - Architecture & Roadmap
      - Propose major refactorings, design patterns, or new modules.
-     - Update the [Roadmap](docs/ROADMAP.md) file with milestones.
+     - Update the [Roadmap](https://github.com/cryptozoide/MailLogSentinel/blob/main/docs/Roadmap.md) file with milestones.
 
 Thank you for making MailLogSentinel better! 🎉 :pray:
