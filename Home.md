@@ -11,6 +11,7 @@ Welcome to the **MailLogSentinel** documentation! Below is the table of contents
 - [Configuration](Configuration)
 - [Usage](Usage)
 - [Output Files](Output-Files)
+- [Email Reports](Email-Reports)
 
 ## Development
 - [Architecture](Architecture)
