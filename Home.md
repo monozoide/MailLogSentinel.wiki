@@ -3,19 +3,19 @@
 Welcome to the **MailLogSentinel** documentation! Below is the table of contents organized by category.
 
 ## Getting Started
-- [Introduction](Introduction.md)
-- [Installation & Setup](Setup.md)
+- [Introduction](Introduction)
+- [Installation & Setup](Setup)
 
 ## Usage & Configuration
-- [Features](Features.md)
+- [Features](Features)
 - [Configuration](Configuration)
-- [Data Management](Data-Management.md)
-- [Reporting](Reporting.md)
+- [Data Management](Data-Management)
+- [Reporting](Reporting)
 
 ## Development
-- [Architecture](Architecture.md)
-- [Contributing](Contributing.md)
+- [Architecture](Architecture)
+- [Contributing](Contributing)
 
 ## Support
-- [License](License.md)
-- [Support](Support.md)
+- [License](License)
+- [Support](Support)
