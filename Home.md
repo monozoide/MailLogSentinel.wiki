@@ -20,4 +20,3 @@ Welcome to the **MailLogSentinel** documentation! Below is the table of contents
 
 ## Support
 - [License](License)
-- [Support](Support)
