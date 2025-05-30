@@ -1,0 +1,1 @@
+See [Licence](https://github.com/cryptozoide/MailLogSentinel/blob/main/LICENSE) and [this discussion](https://github.com/cryptozoide/MailLogSentinel/discussions/6) for more informations
