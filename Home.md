@@ -10,7 +10,7 @@ Welcome to the **MailLogSentinel** documentation! Below is the table of contents
 - [Features](Features)
 - [Configuration](Configuration)
 - [Usage](Usage)
-- [Reporting](Reporting)
+- [Output Files](Output-Files)
 
 ## Development
 - [Architecture](Architecture)
