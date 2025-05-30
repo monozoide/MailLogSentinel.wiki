@@ -12,6 +12,7 @@ Welcome to the **MailLogSentinel** documentation! Below is the table of contents
 - [Usage](Usage)
 - [Output Files](Output-Files)
 - [Email Reports](Email-Reports)
+- [Automated Execution (Systemd)](Automated-Execution)
 
 ## Development
 - [Architecture](Architecture)
