@@ -14,6 +14,9 @@ Welcome to the **MailLogSentinel** documentation! Below is the table of contents
 - [Email Reports](Email-Reports)
 - [Automated Execution (Systemd)](Automated-Execution)
 
+## Additional features
+- [Log Anonymizer Script](Log-Anonymizer-Script)
+
 ## Development
 - [Architecture](Architecture)
 - [Contributing](Contributing)
