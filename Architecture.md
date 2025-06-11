@@ -9,6 +9,9 @@
 3. **DNS Resolver**  
    Performs reverse DNS lookups with LRU caching.
 
+4. **IpInfo**  
+   Perform look up IP address information, such as country, ASN and ASO
+
 4. **Reporter**  
    Builds and sends the daily email report.
 
