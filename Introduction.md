@@ -1,7 +1,7 @@
 # Introduction
 
 **MailLogSentinel** is a lightweight Python tool to:
-- Monitor SASL authentication logs (`Postfix/Dovecot`)
+- Monitor SASL authentication logs (`Postfix`)
 - Extract and store authentication attempt data
 - Generate daily summary reports
 
