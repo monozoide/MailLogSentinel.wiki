@@ -10,9 +10,12 @@ MailLogSentinel generates and utilizes the following key files during its operat
         4.  `user`: The username that was attempted during the login process.
         5.  `hostname`: The result of the reverse DNS lookup for the source IP address. If the lookup fails or is not available, this field will contain `"null"`.
         6.  `reverse_dns_status`: Provides the status of the reverse DNS lookup. Common values include `"OK"` (successful lookup), `"Timeout"`, `"Errno -2 (Name or service not known)"` (common for IPs without a PTR record), or `"Failed (Unknown)"`.
+        7.  `country_code`: to identify countries
+        8.  `asn`: Autonomous System Number
+        9.  `aso`: Autonomous System Organization
     *   **Example Row (Illustrative):**
         ```csv
-        mail.example.com;23/10/2023 14:35;198.51.100.123;admin;host.attacker.net;OK
+        mail.example.com;23/10/2023 14:35;198.51.100.123;admin;host.attacker.net;OK;CN;China Mobile;9808
         ```
 
 *   **Application Log File: `maillogsentinel.log`**
