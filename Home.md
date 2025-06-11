@@ -16,7 +16,7 @@ Welcome to the **MailLogSentinel** documentation! Below is the table of contents
 
 ## Additional features
 - [Log Anonymizer Script](Log-Anonymizer-Script)
-- [IP Information Utility](ipinfo)
+- [IP Information Utility](IP-Information-Utility)
 
 ## Development
 - [Architecture](Architecture)
