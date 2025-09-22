@@ -2,7 +2,7 @@
 
 ## Prerequisites
 * Python: `Python 3.6` or newer is recommended.
-* Mail Server: An active `Postfix/Dovecot` mail server that is configured to generate SASL authentication logs. These logs are typically found in `/var/log/mail.log` or a similar system log file, depending on the system's `rsyslog `or `syslog-ng` configuration.
+* Mail server: **Postfix** configured to emit **SASL** authentication logs (e.g. `/var/log/mail.log`), depending on `rsyslog` or `syslog-ng`.
 * Local MTA (Mail Transfer Agent): A functional MTA (e.g., `Postfix`, `Sendmail`, `Exim`) must be installed and correctly configured on the server where MailLogSentinel runs. This is essential for MailLogSentinel to be able to send email reports.
 * Permissions:
    * The user account under which `maillogsentinel.py` will run (the "operational user") requires read access to the mail server's log files. This often involves adding the user to a group like adm.
