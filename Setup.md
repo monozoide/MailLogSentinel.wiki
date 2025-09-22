@@ -21,7 +21,7 @@ cd MailLogSentinel
 Install the Script: It is recommended to place the script in a system-wide accessible location (e.g., `/usr/local/bin`) and make it executable:
 
 ```bash
-sudo cp bin/maillogsentinel.py /usr/local/bin/maillogsentinel
+sudo cp bin/maillogsentinel.py /usr/local/bin/
 sudo chmod +x /usr/local/bin/maillogsentinel.py
 ```
 
