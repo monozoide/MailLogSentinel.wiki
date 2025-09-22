@@ -15,4 +15,10 @@
 4. **Reporter**  
    Builds and sends the daily email report.
 
+5. **SQL Export**
+   Export the CSV file into an SQL file.
+
+6. **SQL Import**
+   Import the SQL file into the SQLite database.
+
 Each component is decoupled for easy testing and extension.
