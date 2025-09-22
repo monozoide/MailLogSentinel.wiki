@@ -1,11 +1,8 @@
 # Introduction
 
-**MailLogSentinel** is a lightweight Python tool to:
-- Monitor SASL authentication logs (`Postfix`)
-- Extract and store authentication attempt data
-- Generate daily summary reports
+**MailLogSentinel** is a lightweight Python tool that watches Postfix SASL failures. Under systemd, it tails the mail log incrementally (near-real time), appends parsed events to a CSV, then a daily email summarizes activity.
 
-Key goals:
-1. Easy integration (`cron `/ `systemd`)  
-2. Efficient incremental processing  
-3. Handle log rotation (`mail.log.1`, `mail.log.2.gz`)
+# Operating model
+* Continuous ingestion (systemd service): long-running tail with incremental parsing.
+* Data sink (CSV): normalized schema (see Data Schema page).
+* Daily report (systemd timer): composes and sends a daily summary email.
