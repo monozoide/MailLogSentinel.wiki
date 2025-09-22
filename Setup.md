@@ -9,6 +9,9 @@
    * The operational user also needs write access to the working_dir and state_dir directories that will be specified in the configuration file.
    * Root (`sudo`) privileges are required only for the `--setup` command, as it may need to create system directories (like `/etc/maillogsentinel.conf`, `/var/log/maillogsentinel`), set their permissions, and potentially guide the user in adding the operational user to necessary groups.
 
+## Optionnal
+* SQLite3 database.
+
 ## Installation
 
 Clone the Repository:
