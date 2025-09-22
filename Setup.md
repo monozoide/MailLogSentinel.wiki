@@ -1,7 +1,7 @@
 # Installation & Setup
 
 ## Prerequisites
-* Python: `Python 3`.
+* Python: `Python 3.10` or newer is recommended.
 * Mail server: **Postfix** configured to emit **SASL** authentication logs (e.g. `/var/log/mail.log`), depending on `rsyslog` or `syslog-ng`.
 * Local MTA (Mail Transfer Agent): A functional MTA (e.g., `Postfix`, `Sendmail`, `Exim`) must be installed and correctly configured on the server where MailLogSentinel runs. This is essential for MailLogSentinel to be able to send email reports.
 * Permissions:
