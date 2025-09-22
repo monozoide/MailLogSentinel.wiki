@@ -14,7 +14,7 @@
 Clone the Repository:
 
 ```bash
-git clone https://github.com/cryptozoide/MailLogSentinel.git
+git clone https://github.com/monozoide/MailLogSentinel.git
 cd MailLogSentinel
 ```
 
