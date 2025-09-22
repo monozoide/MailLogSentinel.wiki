@@ -1,5 +1,3 @@
-## Funding :moneybag:
-
 # Contributing
 
 We welcome contributions from all kinds of users! Below are the various ways you can help, depending on your interests and skill level.
