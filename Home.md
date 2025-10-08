@@ -20,7 +20,7 @@ Welcome to the **MailLogSentinel** documentation! Below is the table of contents
 
 ## Development
 - [Architecture](Architecture)
-- [Contributing](Contributing)
+- [How can I contribute?](How-can-I-contribute%3F)
 
 ## Support
 - [License](License)
