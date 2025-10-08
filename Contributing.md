@@ -39,7 +39,7 @@ If you can write Python or have experience with network tools:
 
 1. **Fork & Branch**  
    ```bash
-   git clone https://github.com/your-account/MailLogSentinel.git
+   git clone https://github.com/monozoide/MailLogSentinel.git
    cd MailLogSentinel
    git checkout -b feature/awesome-thing
 
